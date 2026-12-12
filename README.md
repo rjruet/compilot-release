@@ -6,8 +6,10 @@ grammar slips, and learns your recurring phrasing on your own machine. There is
 no account, no telemetry and no advertising. Optional AI actions use your own
 endpoint and are off by default.
 
-This repository is the **public download and support surface only**. The source
-repository is private. Builds are produced by GitHub Actions and attached to
+This repository is the **public download and support surface**. The source
+repository is public at
+[`rjruet/compilot`](https://github.com/rjruet/compilot) under the MIT License.
+Builds are produced by GitHub Actions and attached to
 [Releases](https://github.com/rjruet/compilot-release/releases).
 
 ## Download
@@ -32,6 +34,14 @@ Verify a download before installing:
 ```powershell
 Get-FileHash .\Lekhok_0.1.0_x64-setup.exe -Algorithm SHA256
 ```
+
+## Code signing
+
+Free code signing provided by [SignPath.io](https://signpath.io/), certificate
+by [SignPath Foundation](https://signpath.org/). The signing policy is in
+[the source repository](https://github.com/rjruet/compilot/blob/main/CODE_SIGNING_POLICY.md).
+The current previews were published before SignPath approval and are unsigned;
+new releases will carry the SignPath Foundation signature.
 
 ## Install
 
@@ -83,5 +93,5 @@ Release changes are recorded in [CHANGELOG.md](CHANGELOG.md).
 
 ## License
 
-The binaries are free to download and use. The source code is not distributed.
-See [LICENSE](LICENSE).
+The binaries are free to download and use. The source is MIT-licensed at
+[`rjruet/compilot`](https://github.com/rjruet/compilot). See [LICENSE](LICENSE).
